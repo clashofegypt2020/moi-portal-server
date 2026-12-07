@@ -1,0 +1,20 @@
+{
+  "name": "moi-portal-server",
+  "version": "1.0.0",
+  "description": "خادم بوابة طلبات العملاء - نظام إصدار الشهادات البنكية (وزارة الاستثمار)",
+  "main": "server.js",
+  "private": true,
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "create-staff": "node scripts/create-staff.js",
+    "test": "node test/server-test.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
